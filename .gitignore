@@ -1,0 +1,10 @@
+# Reporting snapshot: ignore everything except the explicitly selected files.
+/*
+!/.gitignore
+!/README.md
+!/src/
+/src/*
+!/src/boundary_budget.py
+!/src/shared_development_policy.py
+!/src/proposal_policy.py
+!/src/request_kinds.py
